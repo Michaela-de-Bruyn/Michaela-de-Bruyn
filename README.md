@@ -21,11 +21,10 @@
 
 | | |
 |:--|:--|
-| **💼 Current Role** | Data Engineer at Lesaka |
 | **📊 Experience** | 7+ years across technology, data & operations |
 | **🔐 Cybersecurity Direction** | Governance, Risk & Compliance (GRC) |
 | **☁️ Current Technical Focus** | SQL Server, GCP, data integration & migration |
-| **📍 Location** | Cape Town, South Africa |
+| **📍 Location** | South Africa |
 
 </div>
 
